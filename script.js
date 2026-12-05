@@ -150,3 +150,38 @@ if (mobileMenu && navMenu) {
     });
   });
 }
+
+/* Portfolio category cards: reveal only the selected gallery when clicked. */
+document.querySelectorAll('.portfolio-open').forEach(button => {
+  button.addEventListener('click', () => {
+    const targetId = button.getAttribute('data-panel');
+    const target = document.getElementById(targetId);
+    if (!target) return;
+
+    document.querySelectorAll('.portfolio-detail').forEach(panel => {
+      panel.hidden = panel !== target;
+    });
+
+    document.querySelectorAll('.portfolio-open').forEach(cardButton => {
+      cardButton.setAttribute('aria-expanded', String(cardButton === button));
+    });
+
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+    // The graphic carousel needs a visible width before its slides can be centered.
+    if (targetId === 'graphic-panel' && typeof renderCarousel === 'function') {
+      requestAnimationFrame(() => renderCarousel());
+    }
+  });
+});
+
+document.querySelectorAll('.portfolio-close').forEach(button => {
+  button.addEventListener('click', () => {
+    const panel = button.closest('.portfolio-detail');
+    if (panel) panel.hidden = true;
+
+    document.querySelectorAll('.portfolio-open').forEach(cardButton => {
+      cardButton.setAttribute('aria-expanded', 'false');
+    });
+  });
+});

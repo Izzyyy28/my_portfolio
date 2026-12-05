@@ -1837,3 +1837,148 @@ iframe:hover {
     padding: 24px;
   }
 }
+
+
+/* Dark mode theme using the portfolio's existing lightgreen accent */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #141313;
+  color: lightgreen;
+}
+
+/* Main page surfaces */
+#header,
+#Services,
+#contact,
+.copyright {
+  background-color: #141313;
+  color: lightgreen;
+}
+
+#about {
+  background-color: #101010;
+  color: lightgreen;
+}
+
+/* Green typography throughout the site */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li,
+label,
+.section-title,
+.section-title h1,
+.section-title h2,
+.about-content,
+.about-content p,
+.personal-info,
+.personal-info li,
+.contact-info,
+.contact-info p,
+.copyright p {
+  color: lightgreen;
+}
+
+/* Navigation and links */
+nav {
+  background-color: #101010;
+}
+
+nav ul li a,
+#navigation ul li a,
+.logo,
+a {
+  color: lightgreen;
+}
+
+nav ul li a::after {
+  background-color: lightgreen;
+}
+
+/* Work category cards */
+#Services .portfolio-card {
+  background-color: #1b1b1b;
+  border-color: #383838;
+  color: lightgreen;
+}
+
+#Services .portfolio-card h2,
+#Services .portfolio-card p,
+#Services .portfolio-open {
+  color: lightgreen;
+}
+
+#Services .portfolio-open {
+  border-bottom-color: lightgreen;
+}
+
+#Services .portfolio-open:hover,
+#Services .portfolio-open:focus-visible {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+/* Opened work galleries */
+.portfolio-detail {
+  background-color: #1b1b1b;
+  border-color: #383838;
+  color: lightgreen;
+}
+
+.portfolio-detail h2,
+.portfolio-detail h3,
+.portfolio-detail p,
+.portfolio-detail .work-description h3,
+.portfolio-detail .work-description p,
+.portfolio-detail .video-work h3 {
+  color: lightgreen;
+}
+
+.portfolio-detail .work-item {
+  background-color: #242424;
+  border-color: #383838;
+}
+
+.portfolio-close {
+  color: lightgreen;
+  border-color: lightgreen;
+  background-color: transparent;
+}
+
+.portfolio-detail .category-more,
+.work-link {
+  color: lightgreen;
+}
+
+/* Forms and fields */
+.contact-form input,
+.contact-form textarea {
+  background-color: #202020;
+  color: lightgreen;
+  border-color: #555;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #a5d6a5;
+  opacity: 1;
+}
+
+.contact-form button {
+  color: #141313;
+  background-color: lightgreen;
+}
+
+/* Keep text legible on smaller screens too */
+@media (max-width: 620px) {
+  #Services .portfolio-card {
+    background-color: #1b1b1b;
+  }
+}

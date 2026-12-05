@@ -109,90 +109,94 @@
     </div>
 
     <div class="portfolio-categories">
-      <!-- PHOTOGRAPHY -->
-      <section class="portfolio-category" id="photography">
-        <div class="category-heading">
-          <i class="fa-solid fa-camera" aria-hidden="true"></i>
-          <h2>Photography</h2>
-          <p>Explore my photography works and captured moments.</p>
-        </div>
-        <div class="category-works photography-works">
-          <article class="work-item">
-            <a href="focus_chess.jpeg" target="_blank" rel="noopener noreferrer">
-              <img src="focus_chess.jpeg" alt="Chess photography">
-            </a>
-            <div class="work-description">
-              <h3>Chess</h3>
-              <p>A focused shot of a glass chess knight, highlighting its shape, details, and craftsmanship.</p>
-              <a href="https://www.britannica.com/topic/chess" class="work-link" target="_blank" rel="noopener noreferrer">Read more</a>
-            </div>
-          </article>
-          <article class="work-item">
-            <a href="dark with glasses.jpg" target="_blank" rel="noopener noreferrer">
-              <img src="dark with glasses.jpg" alt="Florascent flower photography">
-            </a>
-            <div class="work-description">
-              <h3>Florascent</h3>
-              <p>A black-and-white flower composition framed through an eyeglass lens.</p>
-              <a href="https://www.lovingly.com/flower-meanings/hibiscus" class="work-link" target="_blank" rel="noopener noreferrer">Read more</a>
-            </div>
-          </article>
-          <article class="work-item">
-            <a href="framing .jpg" target="_blank" rel="noopener noreferrer">
-              <img src="framing .jpg" alt="Gumamela flower photography">
-            </a>
-            <div class="work-description">
-              <h3>Gumamela</h3>
-              <p>A close-up photograph showcasing the natural details and beauty of a gumamela flower.</p>
-              <a href="https://www.lovingly.com/flower-meanings/hibiscus" class="work-link" target="_blank" rel="noopener noreferrer">Read more</a>
-            </div>
-          </article>
-        </div>
-        <a href="Fullscreen-photgraphy-images.html" class="category-more">View all photography works <i class="fa-solid fa-arrow-right"></i></a>
-      </section>
+      <article class="portfolio-card">
+        <i class="fa-solid fa-camera" aria-hidden="true"></i>
+        <h2>Photography</h2>
+        <p>A collection of captured moments, creative compositions, and photography projects.</p>
+        <button class="portfolio-open" type="button" data-panel="photography-panel" aria-expanded="false">Learn more</button>
+      </article>
 
-      <!-- GRAPHIC DESIGN -->
-      <section class="portfolio-category" id="graphic-design">
-        <div class="category-heading">
-          <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
-          <h2>Graphic Design</h2>
-          <p>A collection of my graphic design and creative visual works.</p>
-        </div>
-        <div class="category-works">
-          <div class="carousel-container">
-            <div class="carousel-wrapper">
-              <div class="carousel-track" id="carouselTrack"></div>
-            </div>
-            <div class="pagination" id="pagination"></div>
-          </div>
-          <div class="fullscreen-overlay" id="fullscreenOverlay">
-            <button class="fullscreen-btn" id="prevFullscreen" aria-label="Previous image">&#10094;</button>
-            <img id="fullscreenImage" alt="Graphic design work preview">
-            <button class="fullscreen-btn" id="nextFullscreen" aria-label="Next image">&#10095;</button>
-          </div>
-        </div>
-      </section>
+      <article class="portfolio-card">
+        <i class="fa-solid fa-pen-ruler" aria-hidden="true"></i>
+        <h2>Graphic Design</h2>
+        <p>Explore my graphic design projects, layouts, and digital visual creations.</p>
+        <button class="portfolio-open" type="button" data-panel="graphic-panel" aria-expanded="false">Learn more</button>
+      </article>
 
-      <!-- VIDEO EDITING -->
-      <section class="portfolio-category" id="video-editing">
-        <div class="category-heading">
-          <i class="fa-solid fa-video" aria-hidden="true"></i>
-          <h2>Video Editing</h2>
-          <p>Watch my video editing project and creative presentation.</p>
-        </div>
-        <div class="category-works video-work">
-          <div class="video-frame">
-            <iframe
-              src="https://www.youtube.com/embed/LTKfmioKgiM?autoplay=1&mute=1"
-              title="Cosmetic Advertisement | Lunaria"
-              loading="lazy"
-              allow="autoplay; encrypted-media; picture-in-picture"
-              allowfullscreen>
-            </iframe>
+      <article class="portfolio-card">
+        <i class="fa-solid fa-video" aria-hidden="true"></i>
+        <h2>Video Editing</h2>
+        <p>A showcase of edited videos, creative storytelling, and video projects.</p>
+        <button class="portfolio-open" type="button" data-panel="video-panel" aria-expanded="false">Learn more</button>
+      </article>
+    </div>
+
+    <div class="portfolio-detail" id="photography-panel" hidden>
+      <div class="portfolio-detail-heading">
+        <h2>Photography Works</h2>
+        <button class="portfolio-close" type="button" aria-label="Close Photography works">Close</button>
+      </div>
+      <div class="photography-works">
+        <article class="work-item">
+          <a href="focus_chess.jpeg" target="_blank" rel="noopener noreferrer"><img src="focus_chess.jpeg" alt="Chess photography"></a>
+          <div class="work-description">
+            <h3>Chess</h3>
+            <p>A focused shot of a glass chess knight, highlighting its shape, details, and craftsmanship.</p>
           </div>
-          <h3>Cosmetic Advertisement | Lunaria</h3>
+        </article>
+        <article class="work-item">
+          <a href="dark with glasses.jpg" target="_blank" rel="noopener noreferrer"><img src="dark with glasses.jpg" alt="Florascent flower photography"></a>
+          <div class="work-description">
+            <h3>Florascent</h3>
+            <p>A black-and-white flower composition framed through an eyeglass lens.</p>
+          </div>
+        </article>
+        <article class="work-item">
+          <a href="framing .jpg" target="_blank" rel="noopener noreferrer"><img src="framing .jpg" alt="Gumamela flower photography"></a>
+          <div class="work-description">
+            <h3>Gumamela</h3>
+            <p>A close-up photograph showcasing the natural details and beauty of a gumamela flower.</p>
+          </div>
+        </article>
+      </div>
+      <a href="Fullscreen-photgraphy-images.html" class="category-more">View all photography works <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="portfolio-detail" id="graphic-panel" hidden>
+      <div class="portfolio-detail-heading">
+        <h2>Graphic Design Works</h2>
+        <button class="portfolio-close" type="button" aria-label="Close Graphic Design works">Close</button>
+      </div>
+      <div class="carousel-container">
+        <div class="carousel-wrapper">
+          <div class="carousel-track" id="carouselTrack"></div>
         </div>
-      </section>
+        <div class="pagination" id="pagination"></div>
+      </div>
+      <div class="fullscreen-overlay" id="fullscreenOverlay">
+        <button class="fullscreen-btn" id="prevFullscreen" aria-label="Previous image">&#10094;</button>
+        <img id="fullscreenImage" alt="Graphic design work preview">
+        <button class="fullscreen-btn" id="nextFullscreen" aria-label="Next image">&#10095;</button>
+      </div>
+    </div>
+
+    <div class="portfolio-detail" id="video-panel" hidden>
+      <div class="portfolio-detail-heading">
+        <h2>Video Editing Works</h2>
+        <button class="portfolio-close" type="button" aria-label="Close Video Editing works">Close</button>
+      </div>
+      <div class="video-work">
+        <div class="video-frame">
+          <iframe
+            src="https://www.youtube.com/embed/LTKfmioKgiM?autoplay=0"
+            title="Cosmetic Advertisement | Lunaria"
+            loading="lazy"
+            allow="encrypted-media; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <h3>Cosmetic Advertisement | Lunaria</h3>
+      </div>
     </div>
   </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>

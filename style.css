@@ -1680,3 +1680,601 @@ iframe {
     margin-top: 30vh;
   }
 }
+
+
+/* =========================================================
+   FINAL RESPONSIVE LAYOUT
+   Keeps the existing design, colors, fonts, images and effects.
+   Only adjusts sizing, alignment, spacing and wrapping.
+   ========================================================= */
+
+html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  scroll-padding-top: 70px;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+#header {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  overflow: hidden;
+}
+
+#header::before {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#header .container {
+  width: 100%;
+  max-width: 1500px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 clamp(18px, 4vw, 60px) 30px;
+}
+
+#navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 clamp(16px, 3vw, 40px);
+}
+
+#navigation .logo {
+  flex: 0 0 auto;
+}
+
+#navigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0 clamp(8px, 1.5vw, 22px);
+  margin: 0;
+  padding: 0;
+}
+
+#navigation ul li {
+  margin: 15px 0;
+}
+
+.header-text {
+  width: min(560px, 48%);
+  margin: clamp(150px, 19vh, 230px) clamp(0px, 2vw, 30px) 0 auto;
+  font-size: clamp(18px, 2vw, 25px);
+}
+
+.header-text h1 {
+  font-size: clamp(27px, 3vw, 37px);
+}
+
+.header-text p {
+  font-size: clamp(15px, 1.7vw, 22px);
+  line-height: 1.5;
+}
+
+.icon-container {
+  width: min(560px, 48%);
+  margin: 10px clamp(0px, 2vw, 30px) 0 auto;
+  gap: clamp(16px, 2vw, 30px);
+}
+
+#about,
+#certificate,
+#Activities,
+#Services,
+#contact {
+  width: 100%;
+  max-width: 100%;
+}
+
+#about {
+  padding: clamp(22px, 3vw, 45px) clamp(16px, 4vw, 60px);
+}
+
+.box {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(20px, 4vw, 55px);
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.my-picture {
+  flex: 0 1 32%;
+  min-width: 0;
+}
+
+.my-picture img {
+  display: block;
+  width: min(100%, 300px);
+  height: auto;
+  margin: 58px auto 0;
+}
+
+.about-content {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 40px 0 0;
+}
+
+.about-content, .sub-title p {
+  margin-left: 0;
+}
+
+.about-content p {
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.info1,
+.personal-info {
+  width: 100%;
+  min-width: 0;
+}
+
+.personal-info li {
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.Interests,
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(10px, 1.5vw, 20px);
+  width: 100%;
+  padding-inline: clamp(10px, 3vw, 40px);
+}
+
+.Interests li,
+.skills li {
+  flex: 1 1 250px;
+  width: auto;
+  max-width: 350px;
+  min-width: 0;
+  margin: 5px 0;
+}
+
+.sub-title1 {
+  margin-left: clamp(16px, 3vw, 49px);
+}
+
+.education {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(16px, 3vw, 40px);
+  width: 100%;
+  margin: 20px auto;
+}
+
+.education img {
+  display: block;
+  width: min(100%, 600px);
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+}
+
+.activity-container,
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: clamp(14px, 2vw, 24px);
+  width: 100%;
+  padding: 0 clamp(12px, 2vw, 24px);
+}
+
+.card1 {
+  flex: 1 1 260px;
+  width: auto;
+  max-width: 340px;
+  min-width: 0;
+  margin: 10px;
+}
+
+.card {
+  flex: 1 1 280px;
+  width: auto;
+  max-width: 350px;
+  min-width: 0;
+  margin: 10px;
+}
+
+.card1 img,
+.card-container img {
+  display: block;
+  max-width: 100%;
+}
+
+.card-container img {
+  width: 100%;
+  height: auto;
+}
+
+.card-content,
+.card-contents {
+  overflow-wrap: anywhere;
+}
+
+.carousel-container,
+.carousel-wrapper {
+  width: 100%;
+  max-width: 100%;
+}
+
+.carousel-track {
+  min-width: 0;
+}
+
+.carousel-track img {
+  max-width: 100%;
+  height: auto;
+}
+
+iframe {
+  display: block;
+  width: min(100% - 40px, 1000px);
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 20px auto;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(20px, 4vw, 40px);
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: clamp(18px, 4vw, 40px);
+}
+
+.contact-info,
+.contact-form {
+  flex: 1 1 300px;
+  min-width: 0;
+  max-width: 500px;
+  margin: 0;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form button {
+  width: 100%;
+  max-width: 100%;
+}
+
+.fullscreen-overlay {
+  padding: 16px;
+}
+
+.fullscreen-overlay img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  #header .container {
+    padding-inline: 20px;
+  }
+
+  .header-text,
+  .icon-container {
+    width: min(560px, 58%);
+  }
+
+  .box {
+    gap: 22px;
+  }
+
+  .my-picture {
+    flex-basis: 30%;
+  }
+
+  .my-picture img {
+    width: min(100%, 270px);
+  }
+
+  .personal-info li {
+    padding: 12px;
+  }
+
+  .Interests li,
+  .skills li {
+    flex-basis: 220px;
+  }
+
+  .education img {
+    width: min(100%, 46%);
+  }
+
+  .card1,
+  .card {
+    flex-basis: 240px;
+  }
+}
+
+@media (max-width: 650px) {
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  #navigation {
+    min-height: 58px;
+    height: auto;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
+  #navigation .logo {
+    position: static;
+    width: auto;
+    flex: 0 0 auto;
+  }
+
+  #navigation ul {
+    flex: 1 1 auto;
+    justify-content: flex-end;
+    gap: 4px clamp(7px, 2vw, 14px);
+  }
+
+  #navigation ul li {
+    margin: 6px 0;
+  }
+
+  #navigation ul li a {
+    white-space: nowrap;
+    font-size: clamp(11px, 2.4vw, 14px);
+  }
+
+  #header .container {
+    min-height: 100svh;
+    padding: 70px 18px 25px;
+  }
+
+  .header-text {
+    width: min(100%, 520px);
+    margin: clamp(120px, 22vh, 190px) 0 0 auto;
+  }
+
+  .header-text h1 {
+    font-size: clamp(24px, 5.5vw, 34px);
+  }
+
+  .header-text p {
+    font-size: clamp(14px, 3vw, 18px);
+  }
+
+  .icon-container {
+    width: min(100%, 520px);
+    margin: 12px 0 0 auto;
+    font-size: clamp(20px, 5vw, 27px);
+  }
+
+  #about {
+    padding: 25px 18px;
+  }
+
+  .box {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+  }
+
+  .my-picture {
+    flex: 0 1 35%;
+  }
+
+  .my-picture img {
+    width: 100%;
+    max-width: 220px;
+    margin: 20px auto;
+  }
+
+  .about-content {
+    flex: 1 1 55%;
+    margin: 15px 0;
+  }
+
+  .about-content p {
+    font-size: clamp(14px, 2.6vw, 16px);
+  }
+
+  .sub-title {
+    font-size: clamp(27px, 6vw, 40px);
+  }
+
+  .personal-info li {
+    padding: 10px;
+    font-size: clamp(12px, 2.5vw, 14px);
+  }
+
+  .Interests,
+  .skills {
+    padding-inline: 10px;
+    gap: 8px;
+  }
+
+  .Interests li,
+  .skills li {
+    flex: 1 1 190px;
+    padding: 12px;
+    font-size: clamp(13px, 2.5vw, 15px);
+  }
+
+  .sub-title1 {
+    margin-left: 16px;
+    font-size: clamp(23px, 5vw, 30px);
+  }
+
+  .education {
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .education img {
+    width: min(100%, 46%);
+  }
+
+  .card1,
+  .card {
+    flex: 1 1 220px;
+    max-width: 100%;
+    margin: 6px;
+  }
+
+  .section-title h1 {
+    margin-left: 0;
+    font-size: clamp(30px, 7vw, 44px);
+    text-align: center;
+  }
+
+  .section-title h2 {
+    margin-left: 4%;
+    font-size: clamp(21px, 4vw, 28px);
+  }
+
+  .contact-container {
+    gap: 22px;
+    padding: 22px 16px;
+  }
+
+  .contact-info,
+  .contact-form {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .contact-info h1 {
+    font-size: clamp(30px, 7vw, 42px);
+  }
+}
+
+@media (max-width: 420px) {
+  #navigation {
+    align-items: center;
+    padding-inline: 8px;
+  }
+
+  #navigation ul {
+    gap: 3px 7px;
+  }
+
+  #navigation ul li a {
+    font-size: 10px;
+  }
+
+  #header .container {
+    padding-inline: 14px;
+  }
+
+  .header-text {
+    margin-top: clamp(115px, 20vh, 155px);
+  }
+
+  .header-text h1 {
+    font-size: 23px;
+  }
+
+  .header-text p {
+    font-size: 14px;
+  }
+
+  .box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .my-picture {
+    flex: 0 1 auto;
+    width: 100%;
+  }
+
+  .my-picture img {
+    width: min(78%, 240px);
+    margin: 20px auto 5px;
+  }
+
+  .about-content {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .about-content p {
+    font-size: 14px;
+  }
+
+  .Interests li,
+  .skills li {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .education {
+    flex-direction: column;
+  }
+
+  .education img {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .card1,
+  .card {
+    flex: 1 1 100%;
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  iframe {
+    width: 100%;
+    margin: 16px auto;
+  }
+
+  .fullscreen-btn {
+    font-size: 25px;
+    padding: 8px 12px;
+  }
+
+  #prevFullscreen {
+    left: 8px;
+  }
+
+  #nextFullscreen {
+    right: 8px;
+  }
+}

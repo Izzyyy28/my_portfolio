@@ -90,3 +90,77 @@ th, td{
     float: left;
     
 }
+
+
+/* Responsive sizing only — retain the existing table colors, fonts and styling. */
+table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+}
+
+th,
+td {
+  overflow-wrap: anywhere;
+}
+
+.Image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.navbar ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: min(100%, 1100px);
+  padding: 0;
+}
+
+.navbar li {
+  float: none;
+}
+
+.navbar a {
+  font-size: clamp(16px, 2.5vw, 32px);
+}
+
+@media (max-width: 700px) {
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  th,
+  td {
+    min-width: 115px;
+    font-size: clamp(13px, 2.5vw, 18px);
+    padding: 9px;
+  }
+
+  td:nth-child(3) {
+    min-width: 220px;
+  }
+
+  .Image img {
+    width: 100%;
+    max-width: 180px;
+  }
+
+  .navbar a {
+    padding: 10px 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  th,
+  td {
+    padding: 7px;
+  }
+
+  .navbar a {
+    font-size: 15px;
+  }
+}

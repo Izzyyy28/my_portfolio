@@ -1982,3 +1982,74 @@ nav ul li a::after {
     background-color: #1b1b1b;
   }
 }
+
+
+/* Dark mode for My Works cards and their opened project panels */
+#Services {
+  background-color: #141313;
+  color: lightgreen;
+}
+
+#Services > .section-title h1 {
+  color: lightgreen;
+}
+
+#Services .portfolio-card {
+  background: #1e1e1e;
+  border: 1px solid #333;
+  color: lightgreen;
+  box-shadow: 0 4px 10px rgba(0, 255, 100, 0.1);
+}
+
+#Services .portfolio-card > i,
+#Services .portfolio-card h2,
+#Services .portfolio-card p {
+  color: lightgreen;
+}
+
+#Services .portfolio-open {
+  color: lightgreen;
+  border-bottom-color: lightgreen;
+}
+
+#Services .portfolio-open:hover,
+#Services .portfolio-open:focus-visible {
+  color: #a8ffae;
+  border-bottom-color: #a8ffae;
+}
+
+#Services .portfolio-detail {
+  background: #1e1e1e;
+  border-color: #333;
+  color: lightgreen;
+}
+
+#Services .portfolio-detail-heading h2,
+#Services .portfolio-detail .work-description h3,
+#Services .portfolio-detail .work-description p,
+#Services .portfolio-detail .video-work h3 {
+  color: lightgreen;
+}
+
+#Services .portfolio-detail .work-item {
+  background: #141313;
+  border-color: #333;
+}
+
+#Services .portfolio-close,
+#Services .category-more {
+  color: lightgreen;
+  border-color: lightgreen;
+}
+
+#Services .portfolio-close:hover {
+  background: lightgreen;
+  color: #141313;
+}
+
+@media (prefers-color-scheme: dark) {
+  #Services .portfolio-card,
+  #Services .portfolio-detail {
+    background: #1e1e1e;
+  }
+}

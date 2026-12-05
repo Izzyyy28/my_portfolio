@@ -1325,3 +1325,358 @@ iframe:hover {
   }
 
 }
+
+
+/* Responsive adjustments only — original colors, fonts, images and visual styling are preserved. */
+#header {
+  min-height: 100vh;
+  height: auto;
+  overflow: hidden;
+  padding-bottom: 30px;
+}
+
+.header-text {
+  width: min(560px, calc(100% - 40px));
+  margin-left: auto;
+  margin-right: 30px;
+}
+
+.icon-container {
+  width: min(560px, calc(100% - 40px));
+  margin-left: auto;
+  margin-right: 30px;
+}
+
+.box {
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.my-picture img {
+  display: block;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-content {
+  min-width: 0;
+  margin-left: 0;
+}
+
+.about-content p {
+  max-width: 100%;
+}
+
+.personal-info {
+  width: 100%;
+  min-width: 0;
+}
+
+.personal-info li {
+  width: 100%;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.Interests,
+.skills {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.Interests li,
+.skills li {
+  flex: 1 1 250px;
+  width: auto;
+  max-width: 350px;
+  margin-left: 0;
+}
+
+.education {
+  flex-wrap: wrap;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.education img {
+  width: min(100%, 600px);
+  max-width: 100%;
+  margin-left: 0;
+}
+
+.activity-container,
+.card-container {
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card1,
+.card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.card-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.contact-form {
+  min-width: 0;
+  max-width: 100%;
+  margin-right: 0;
+}
+
+.contact-form input,
+.contact-form textarea {
+  max-width: 100%;
+}
+
+iframe {
+  max-width: 100%;
+}
+
+@media (max-width: 900px) {
+  .header-text,
+  .icon-container {
+    margin-left: auto;
+    margin-right: 24px;
+  }
+
+  .about-content,
+  .about-content, .sub-title p {
+    margin-left: 0;
+  }
+
+  .personal-info li {
+    width: 100%;
+  }
+
+  .Interests li,
+  .skills li {
+    flex-basis: 220px;
+  }
+
+  .education {
+    gap: 20px;
+    padding: 16px;
+  }
+
+  .card1 {
+    margin: 16px;
+  }
+
+  .card {
+    margin: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  #header {
+    min-height: 100svh;
+    height: auto;
+    padding: 70px 18px 28px;
+  }
+
+  nav {
+    height: auto;
+    min-height: 50px;
+    padding: 8px 12px;
+  }
+
+  .logo {
+    left: 14px;
+    top: 10px;
+    width: auto;
+  }
+
+  nav ul {
+    float: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px 12px;
+    margin: 0 0 0 48px;
+    padding: 0;
+  }
+
+  nav ul li {
+    margin: 8px 0;
+  }
+
+  nav ul li a {
+    font-size: 13px;
+  }
+
+  .header-text {
+    width: 100%;
+    margin: 34vh 0 0;
+    font-size: clamp(17px, 4vw, 22px);
+  }
+
+  .header-text h1 {
+    font-size: clamp(27px, 7vw, 37px);
+  }
+
+  .header-text p {
+    font-size: clamp(14px, 3.8vw, 18px);
+  }
+
+  .icon-container {
+    width: 100%;
+    margin: 8px 0 0;
+    gap: 20px;
+    font-size: 25px;
+  }
+
+  .box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .my-picture {
+    width: 100%;
+  }
+
+  .my-picture img {
+    width: min(300px, 85%);
+    margin: 28px auto 0;
+  }
+
+  .about-content,
+  .about-content, .sub-title p {
+    width: 100%;
+    margin: 20px 0 0;
+  }
+
+  .about-content p {
+    font-size: 16px;
+    text-align: left;
+  }
+
+  .sub-title {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+
+  .info1 {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .personal-info {
+    width: 100%;
+  }
+
+  .personal-info li {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .Interests,
+  .skills {
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .Interests li,
+  .skills li {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+  }
+
+  .sub-title1 {
+    margin-left: 0;
+    font-size: 26px;
+  }
+
+  .education {
+    flex-direction: column;
+    padding: 12px 0;
+    gap: 16px;
+  }
+
+  .education img {
+    width: 100%;
+    margin: 0;
+  }
+
+  .activity-container,
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .card1,
+  .card {
+    width: 100%;
+    max-width: 420px;
+    margin: 10px 0;
+  }
+
+  .card-container img {
+    width: 100%;
+  }
+
+  .section-title h1 {
+    margin-left: 0;
+    font-size: clamp(30px, 8vw, 42px);
+    text-align: center;
+  }
+
+  .section-title h2 {
+    margin-left: 0;
+    font-size: 24px;
+    text-align: center;
+  }
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 16px auto;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+    margin: 0;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 360px) {
+  nav ul {
+    gap: 4px 8px;
+    margin-left: 42px;
+  }
+
+  nav ul li a {
+    font-size: 12px;
+  }
+
+  .header-text {
+    margin-top: 30vh;
+  }
+}

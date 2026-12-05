@@ -1752,3 +1752,88 @@ iframe:hover {
     max-height: 300px;
   }
 }
+
+
+/* Final polish for My Works heading and category cards */
+#Services {
+  width: 100%;
+  padding-top: 20px;
+}
+
+#Services > .section-title {
+  width: 100%;
+  padding: 0 clamp(18px, 4.5vw, 80px);
+  margin: 0;
+  text-align: left;
+}
+
+#Services > .section-title h1 {
+  width: 100%;
+  margin: 0;
+  text-align: left;
+}
+
+#Services .portfolio-categories {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(16px, 2vw, 28px);
+}
+
+#Services .portfolio-card {
+  min-height: 320px;
+  height: 100%;
+  padding: clamp(22px, 2.5vw, 38px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+#Services .portfolio-card > i {
+  margin: 0 0 20px;
+  line-height: 1;
+}
+
+#Services .portfolio-card h2 {
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+#Services .portfolio-card p {
+  flex: 1 1 auto;
+  width: 100%;
+  margin: 0 0 22px;
+  text-align: left;
+}
+
+#Services .portfolio-open {
+  margin-top: auto;
+  align-self: flex-start;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  #Services .portfolio-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  #Services > .section-title {
+    padding-inline: 16px;
+  }
+
+  #Services .portfolio-categories {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 20px 16px 32px;
+  }
+
+  #Services .portfolio-card {
+    min-height: 250px;
+    padding: 24px;
+  }
+}

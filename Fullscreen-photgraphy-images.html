@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography</title>
+
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+    .fullscreen-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: rgba(0, 0, 0, 0.95);
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+      flex-direction: row;
+    }
+
+    .fullscreen-overlay.show {
+      display: flex;
+    }
+    
+    .fullscreen-overlay img {
+      max-width: 90%;
+      max-height: 90%;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+    
+    .fullscreen-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 36px;
+      background: rgba(0, 0, 0, 0.5);
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      cursor: pointer;
+      z-index: 1000;
+    }
+    
+    #prevFullscreen {
+      left: 30px;
+    }
+    
+    #nextFullscreen {
+      right: 30px;
+    }
+  </style>
+
+</head>
+<body>
+  <div id="fullscreen-view" class="fullscreen-overlay">
+    <button class="fullscreen-btn" id="prevFullscreen">&#10094;</button>
+    <img id="fullscreen-img" src="" alt="Fullscreen Image">
+    <button class="fullscreen-btn" id="nextFullscreen">&#10095;</button>
+  </div>
+  
+  <script>
+  const imageSources = [
+  "IMG_0405.jpeg",
+  "IMG_0416.jpeg",
+  "IMG_0428.jpeg",
+  "IMG_8954.jpeg"
+  ];
+  
+  const fullscreenView = document.getElementById('fullscreen-view');
+  const fullscreenImg = document.getElementById('fullscreen-img');
+  const prevBtn = document.getElementById('prevFullscreen');
+  const nextBtn = document.getElementById('nextFullscreen');
+  window.addEventListener('DOMContentLoaded', () => {
+  openFullscreen(0); 
+  });
+  
+  let currentIndex = 0;
+  
+  function openFullscreen(index) {
+    currentIndex = index;
+    fullscreenImg.src = imageSources[currentIndex];
+    fullscreenView.classList.add('show');
+  }
+  
+  function showNext() {
+    currentIndex = (currentIndex + 1) % imageSources.length;
+    fullscreenImg.src = imageSources[currentIndex];
+  }
+  
+  function showPrev() {
+    currentIndex = (currentIndex - 1 + imageSources.length) % imageSources.length;
+    fullscreenImg.src = imageSources[currentIndex];
+  }
+  
+  nextBtn.addEventListener('click', showNext);
+  prevBtn.addEventListener('click', showPrev);
+  
+  document.addEventListener('keydown', (e) => {
+    if (fullscreenView.classList.contains('show')) {
+      if (e.key === 'Escape') fullscreenView.classList.remove('show');
+      if (e.key === 'ArrowRight') showNext(); 
+      if (e.key === 'ArrowLeft') showPrev();
+    }
+  });
+  
+  fullscreenImg.addEventListener('click', () => {
+    fullscreenView.classList.remove('show');
+  });
+  
+  fullscreenView.addEventListener('click', (e) => {
+    if (e.target === fullscreenView) {
+      window.history.back();  
+    }
+    });
+</script>
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 3 Activity</title>
+</head>
+<h1>Form</h1>
+<body>
+    <form>
+       <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea id="address" name="address" rows="3" cols="30"></textarea><br><br>
+
+        <label for="postcode">Postcode:</label>
+        <input type="text" id="postcode" name="postcode"><br><br>
+
+        <table border="1px">
+            <tr>
+                <th>Product</th>
+                <th>Part Number</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Subtotal</th>
+            </tr>
+            <tr>
+                <td>EconoBox</td>
+                <td>LB100</td>
+                <td><input type="number" name="qty1" value="3"></td>
+                <td>R5</td>
+                <td>R15</td>
+            </tr>
+            <tr>
+                <td>Standard Box</td>
+                <td>LB200</td>
+                <td><input type="number" name="qty2" value="4"></td>
+                <td>R10</td>
+                <td>R40</td>
+            </tr>
+            <tr>
+                <td>Premium Box</td>
+                <td>LB300</td>
+                <td><input type="number" name="qty3" value="1"></td>
+                <td>R15</td>
+                <td>R15</td>
+            </tr>
+            <tr>
+                <td>Deluxe Box</td>
+                <td>LB400</td>
+                <td><input type="number" name="qty4" value="0"></td>
+                <td>R20</td>
+                <td>R0</td>
+            </tr>
+            <tr>
+                <td>Super Deluxe Box</td>
+                <td>LB500</td>
+                <td><input type="number" name="qty5" value="1"></td>
+                <td>R30</td>
+                <td>R30</td>
+            </tr>
+            <tr>
+                <td colspan="4" align="right"><strong>Total:</strong></td>
+                <td>R100</td>
+            </tr>
+        </table>
+
+        <h3>Credit Card Details</h3>
+        <label>Card Type:</label><br>
+        <input type="radio" name="card" value="Mastercard"> Mastercard
+        <input type="radio" name="card" value="Visa"> Visa
+        <input type="radio" name="card" value="Amex"> American Express
+        <input type="radio" name="card" value="Diners"> Diners Club <br><br>
+
+        <label for="cardNumber">Card Number:</label>
+        <input type="text" id="cardNumber" name="cardNumber"><br><br>
+
+        <label for="expiry">Expiry Date:</label>
+        <input type="text" id="expiry" name="expiry" placeholder="MM/YY"><br><br>
+
+        <label for="delivery">Delivery Address:</label><br>
+        <textarea id="delivery" name="delivery" rows="3" cols="30"></textarea><br><br>
+
+        <button type="submit">Send order</button>
+        <button type="reset">Clear form</button>
+    </form>
+</body>
+</body>
+</html>

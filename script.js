@@ -1,0 +1,148 @@
+const images = [
+  'img1.png',
+  'img2.png',
+  'img3.png',
+  'img4.png',
+  'img5.png',
+  'img6.png',
+  'canva.png',
+  'lab5-Recovered.jpg',
+  'graphic_design_xmas.png',
+  'bridge.jpg'
+
+    ];
+
+    const track = document.getElementById('carouselTrack');
+    const pagination = document.getElementById('pagination');
+    const itemWidth = 330;
+    let currentIndex = 3;
+
+    function renderCarousel() {
+  track.innerHTML = '';
+  const imgElements = [];
+
+  images.forEach((src, i) => {
+    const img = document.createElement('img');
+    img.src = src;
+    if (i === currentIndex) img.classList.add('active');
+    imgElements.push(img);
+    track.appendChild(img);
+  });
+
+  
+  Promise.all(imgElements.map(img => new Promise(resolve => {
+    if (img.complete) resolve();
+    else img.onload = resolve;
+  }))).then(() => {
+    const allWidths = Array.from(track.children).map(el => el.offsetWidth + 20); 
+    const totalWidth = allWidths.reduce((sum, w) => sum + w, 0);
+    track.style.width = totalWidth + 'px';
+
+    const wrapperWidth = document.querySelector('.carousel-wrapper').offsetWidth;
+    const centerOffset = wrapperWidth / 2 - (imgElements[currentIndex].offsetWidth / 2);
+
+ 
+    let translateX = 0;
+    for (let i = 0; i < currentIndex; i++) {
+      translateX += allWidths[i];
+    }
+
+    track.style.transform = `translateX(${-translateX + centerOffset}px)`;
+  });
+}
+
+
+function renderPagination() {
+  pagination.innerHTML = '';
+  images.forEach((_, i) => {
+    const button = document.createElement('button');
+    button.textContent = i + 1;
+    if (i === currentIndex) {
+      button.classList.add('active');
+    }
+    button.onclick = () => {
+      currentIndex = i;
+      renderCarousel();
+    };
+    pagination.appendChild(button);
+  });
+    };
+
+    renderCarousel();
+    renderPagination();
+
+    
+const overlay = document.getElementById('fullscreenOverlay');
+const fullscreenImg = document.getElementById('fullscreenImage');
+const prevFullscreen = document.getElementById('prevFullscreen');
+const nextFullscreen = document.getElementById('nextFullscreen');
+
+let fullscreenIndex = null;
+
+track.addEventListener('click', (e) => {
+  if (e.target.tagName === 'IMG') {
+    fullscreenIndex = Array.from(track.children).indexOf(e.target);
+    openFullscreen(fullscreenIndex);
+  }
+});
+
+function openFullscreen(index) {
+  fullscreenIndex = index;
+  fullscreenImg.src = images[fullscreenIndex];
+  overlay.classList.add('show');
+}
+
+function closeFullscreen() {
+  overlay.classList.remove('show');
+}
+
+prevFullscreen.onclick = () => {
+  fullscreenIndex = (fullscreenIndex - 1 + images.length) % images.length;
+  openFullscreen(fullscreenIndex);
+};
+
+nextFullscreen.onclick = () => {
+  fullscreenIndex = (fullscreenIndex + 1) % images.length;
+  openFullscreen(fullscreenIndex);  
+};
+
+overlay.addEventListener('click', (e) => {
+  if (e.target === overlay) {
+    closeFullscreen();
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (!overlay.classList.contains('show')) return;
+
+  if (e.key === 'ArrowLeft') prevFullscreen.click();
+  else if (e.key === 'ArrowRight') nextFullscreen.click();
+  else if (e.key === 'Escape') closeFullscreen();
+});
+
+
+
+// acvity
+const activityToggle = document.getElementById('activity-toggle');
+const activityCards = document.getElementById('activity-cards');
+
+activityToggle.addEventListener('click', () => {
+  const isVisible = activityCards.style.display === 'flex';
+  activityCards.style.display = isVisible ? 'none' : 'flex';
+  activityToggle.classList.toggle('rotated');
+});
+
+const mobileMenu = document.querySelector('.menu-toggle');
+const navMenu = document.querySelector('.nav-menu');
+
+mobileMenu.addEventListener('click', () => {
+    mobileMenu.classList.toggle('active');
+    navMenu.classList.toggle('active');
+});
+
+document.querySelectorAll('.nav-menu li a').forEach(link => {
+    link.addEventListener('click', () => {
+        mobileMenu.classList.remove('active');
+        navMenu.classList.remove('active');
+    });
+});

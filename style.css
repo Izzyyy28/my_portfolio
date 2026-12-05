@@ -1526,3 +1526,229 @@ iframe:hover {
     max-height: 220px;
   }
 }
+
+
+/* Click-to-open portfolio categories: styling based on the supplied reference image */
+.portfolio-categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+  padding: 30px clamp(18px, 4.5vw, 80px) 45px;
+}
+
+.portfolio-card {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 300px;
+  padding: clamp(24px, 3vw, 46px);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  border: 1px solid #d1d0c8;
+  border-radius: 3px;
+  background: #f7f7f0;
+  color: #262626;
+}
+
+.portfolio-card > i {
+  margin-bottom: 18px;
+  color: #e8784e;
+  font-size: 38px;
+}
+
+.portfolio-card h2 {
+  margin: 0 0 8px;
+  color: #262626;
+  font-size: clamp(24px, 2.2vw, 36px);
+  line-height: 1.15;
+}
+
+.portfolio-card p {
+  margin: 0 0 12px;
+  color: #555;
+  font-size: clamp(15px, 1.35vw, 20px);
+  line-height: 1.7;
+}
+
+.portfolio-open {
+  display: inline-block;
+  width: auto;
+  margin-top: auto;
+  padding: 0;
+  border: 0;
+  border-bottom: 2px solid #e8784e;
+  border-radius: 0;
+  background: transparent;
+  color: #e8784e;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.portfolio-open:hover,
+.portfolio-open:focus-visible {
+  color: #c95e37;
+  border-color: #c95e37;
+}
+
+.portfolio-detail[hidden] {
+  display: none !important;
+}
+
+.portfolio-detail {
+  width: min(100% - 40px, 1250px);
+  margin: 10px auto 45px;
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid #d1d0c8;
+  background: #f7f7f0;
+  color: #262626;
+}
+
+.portfolio-detail-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.portfolio-detail-heading h2 {
+  margin: 0;
+  color: #262626;
+  font-size: clamp(22px, 3vw, 32px);
+}
+
+.portfolio-close {
+  padding: 7px 14px;
+  border: 1px solid #e8784e;
+  border-radius: 3px;
+  background: transparent;
+  color: #e8784e;
+  font: inherit;
+  cursor: pointer;
+}
+
+.photography-works {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.portfolio-detail .work-item {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #d1d0c8;
+  border-radius: 3px;
+  background: #fff;
+}
+
+.portfolio-detail .work-item img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.portfolio-detail .work-description {
+  padding: 14px;
+}
+
+.portfolio-detail .work-description h3 {
+  margin: 0 0 8px;
+  color: #262626;
+}
+
+.portfolio-detail .work-description p {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.portfolio-detail .category-more {
+  color: #e8784e;
+}
+
+.portfolio-detail .carousel-container,
+.portfolio-detail .carousel-wrapper {
+  width: 100%;
+  max-width: 100%;
+}
+
+.portfolio-detail .carousel-wrapper {
+  overflow: hidden;
+}
+
+.portfolio-detail .carousel-track {
+  display: flex;
+  align-items: center;
+}
+
+.portfolio-detail .carousel-track img {
+  max-width: min(70vw, 330px);
+  max-height: 280px;
+  object-fit: contain;
+}
+
+.portfolio-detail .pagination {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+}
+
+.portfolio-detail .video-frame {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.portfolio-detail .video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  margin: 0;
+  border: 0;
+}
+
+.portfolio-detail .video-work h3 {
+  margin: 14px auto 0;
+  max-width: 850px;
+  color: #262626;
+}
+
+@media (max-width: 900px) {
+  .portfolio-categories {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .photography-works {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .portfolio-categories {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 20px 16px 32px;
+  }
+  .portfolio-card {
+    min-height: 230px;
+    padding: 24px;
+  }
+  .photography-works {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .portfolio-detail {
+    width: calc(100% - 28px);
+    margin: 8px auto 30px;
+    padding: 16px;
+  }
+  .portfolio-detail .work-item img {
+    height: auto;
+    max-height: 300px;
+  }
+}

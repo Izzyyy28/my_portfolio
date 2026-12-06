@@ -3023,3 +3023,35 @@ nav ul li a::after {
   transform: none !important;
   transition: none !important;
 }
+
+
+/* Keep the main navbar visible across every section */
+#header #navigation {
+  position: fixed !important;
+  top: 14px;
+  left: 6%;
+  z-index: 9999;
+}
+
+/* Leave clear space when navigating to sections with the fixed navbar */
+#header,
+#about,
+#Services,
+#contact {
+  scroll-margin-top: 88px;
+}
+
+@media (max-width: 760px) {
+  #header #navigation {
+    top: 12px;
+    left: 4%;
+    z-index: 9999;
+  }
+
+  #header,
+  #about,
+  #Services,
+  #contact {
+    scroll-margin-top: 76px;
+  }
+}

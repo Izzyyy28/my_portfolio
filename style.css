@@ -2990,7 +2990,7 @@ nav ul li a::after {
 }
 
 
-/* Homepage social icons — brand colors only on hover */
+/* Homepage social icons — no hover effects */
 #header .icon-container {
   bottom: 16%;
   gap: 15px;
@@ -3003,32 +3003,7 @@ nav ul li a::after {
   background: rgba(0,0,0,.34);
   color: #fff;
   box-shadow: 0 4px 14px rgba(0,0,0,.18);
-  transition:
-    color .28s ease,
-    background .28s ease,
-    border-color .28s ease,
-    box-shadow .28s ease;
-}
-
-#header .icon-container a.fa-facebook-f:hover {
-  color: #fff;
-  border-color: #1877F2;
-  background: #1877F2;
-  box-shadow: 0 8px 24px rgba(24,119,242,.38);
-}
-
-#header .icon-container a.fa-instagram:hover {
-  color: #fff;
-  border-color: #E1306C;
-  background: linear-gradient(135deg, #833AB4 0%, #C13584 48%, #E1306C 100%);
-  box-shadow: 0 8px 24px rgba(225,48,108,.36);
-}
-
-#header .icon-container a.fa-envelope:hover {
-  color: #fff;
-  border-color: #EA4335;
-  background: #EA4335;
-  box-shadow: 0 8px 24px rgba(234,67,53,.36);
+  transition: none !important;
 }
 
 @media (max-width: 760px) {
@@ -3037,27 +3012,14 @@ nav ul li a::after {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  #header .icon-container a {
-    transition: none !important;
-  }
-  #header .icon-container a:hover {
-    transform: none;
-  }
-}
-
-
-/* Final override: homepage social icons change color only */
-#header .icon-container a,
-#header .icon-container a:hover,
-#header .icon-container a:focus,
-#header .icon-container a:active {
-  transform: none !important;
-  transition: color .28s ease, background-color .28s ease, background .28s ease, border-color .28s ease !important;
-}
 
 #header .icon-container a:hover,
 #header .icon-container a:focus,
 #header .icon-container a:active {
+  color: inherit !important;
+  background: rgba(0,0,0,.34) !important;
+  border-color: rgba(255,255,255,.68) !important;
   box-shadow: 0 4px 14px rgba(0,0,0,.18) !important;
+  transform: none !important;
+  transition: none !important;
 }

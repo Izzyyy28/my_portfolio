@@ -2520,627 +2520,80 @@ nav ul li a::after {
 }
 
 
-/* About Me redesign — clean, minimal and responsive */
-#about {
-  padding: clamp(64px, 8vw, 104px) clamp(20px, 6vw, 84px);
-  background: #111412;
-  color: #e7eee7;
-}
-
-#about .box {
-  width: 100%;
-  max-width: 1160px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(34px, 5vw, 68px);
-}
-
-#about .my-picture {
-  width: 100%;
-  max-width: 300px;
-  margin: 8px auto 0;
-  padding: 0;
-  border: 0;
-  border-radius: 8px;
-  background: none;
-  box-shadow: none;
-}
-
-#about .my-picture::before {
-  display: none;
-}
-
-#about .my-picture img {
-  display: block;
-  width: 100%;
-  height: 390px;
-  margin: 0;
-  object-fit: cover;
-  object-position: center;
-  border: 1px solid #343d35;
-  border-radius: 8px;
-  filter: grayscale(100%);
-  box-shadow: 0 14px 34px rgba(0,0,0,.24);
-}
-
-#about .about-content {
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-}
-
-#about .about-content::before {
-  content: "A LITTLE ABOUT ME";
-  display: block;
-  margin: 0 0 12px;
-  color: #a5d6a5;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 2.4px;
-}
-
-#about .about-content .sub-title {
-  margin: 0 0 18px;
-  color: #b7e4b7;
-  font-size: clamp(32px, 4.2vw, 46px);
-  font-weight: 700;
-  letter-spacing: .3px;
-  line-height: 1.15;
-}
-
-#about .about-content > p {
-  max-width: 740px;
-  margin: 0 0 26px;
-  color: #d0d8d0;
-  font-size: 15px;
-  line-height: 1.85;
-  text-align: left;
-}
-
-#about .info1 {
-  display: block;
-  width: 100%;
-}
-
-#about .personal-info {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 28px;
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid #303a31;
-  list-style: none;
-}
-
-#about .personal-info li {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 5px;
-  width: auto;
-  min-width: 0;
-  min-height: 68px;
-  margin: 0;
-  padding: 12px 0;
-  border: 0;
-  border-bottom: 1px solid #303a31;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: #e7eee7;
-  font-size: 14px;
-  line-height: 1.55;
-  overflow-wrap: anywhere;
-  transition: none;
-}
-
-#about .personal-info li:hover {
-  transform: none;
-  border-color: #303a31;
-  background: transparent;
-}
-
-#about .personal-info li strong {
-  color: #a5d6a5;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.3px;
-  text-transform: uppercase;
-}
-
-#about .personal-info li span {
-  color: #e0e7e0;
-  font-size: 13px;
-  line-height: 1.55;
-}
-
-#about .about-extra {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-  margin-top: 22px;
-}
-
-#about .about-detail-card {
-  min-width: 0;
-  padding: 20px;
-  border: 1px solid #303a31;
-  border-radius: 8px;
-  background: #171c18;
-  box-shadow: none;
-  transition: border-color .2s ease;
-}
-
-#about .about-detail-card::after {
-  display: none;
-}
-
-#about .about-detail-card:hover {
-  transform: none;
-  border-color: #668b68;
-  box-shadow: none;
-}
-
-#about .about-card-heading {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin: 0 0 16px;
-}
-
-#about .about-card-icon {
-  display: grid;
-  place-items: center;
-  flex: 0 0 38px;
-  width: 38px;
-  height: 38px;
-  border: 1px solid #3d5940;
-  border-radius: 7px;
-  background: #202a21;
-  color: #b7e4b7;
-  font-size: 16px;
-}
-
-#about .about-kicker {
-  display: block;
-  margin: 0 0 3px;
-  color: #9aaf9b;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-
-#about .about-card-heading h2 {
-  margin: 0;
-  color: #e7eee7;
-  font-size: 19px;
-  line-height: 1.25;
-}
-
-#about .about-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 7px;
-  margin: 0 0 13px;
-}
-
-#about .about-tags span {
-  padding: 7px 10px;
-  border: 1px solid #354638;
-  border-radius: 4px;
-  background: #1d261f;
-  color: #c9ddca;
-  font-size: 11px;
-  line-height: 1.25;
-}
-
-#about .about-detail-card p {
-  margin: 0;
-  color: #aeb9af;
-  font-size: 12px;
-  line-height: 1.7;
-}
-
-#about #certificate {
-  width: 100%;
-  max-width: 1160px;
-  margin: 72px auto 0;
-  padding: 30px 0 0;
-  border-top: 1px solid #303a31;
-  background: transparent;
-}
-
-#about #certificate .sub-title1 {
-  margin: 0 0 22px;
-  color: #b7e4b7;
-  font-size: clamp(25px, 3vw, 32px);
-  font-weight: 700;
-}
-
-#about #certificate .education {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: 18px;
-  margin: 0;
-  padding: 0;
-}
-
-#about #certificate .education a {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  text-decoration: none;
-}
-
-#about #certificate .education li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  list-style: none;
-}
-
-#about #certificate .education img {
-  display: block;
-  width: min(100%, 420px);
-  max-width: 100%;
-  height: auto;
-  margin: 0;
-  border: 1px solid #303a31;
-  border-radius: 7px;
-  background: #171c18;
-  box-shadow: none;
-  filter: grayscale(25%);
-  transition: filter .2s ease, border-color .2s ease;
-}
-
-#about #certificate .education img:hover {
-  transform: none;
-  border-color: #668b68;
-  box-shadow: none;
-  filter: grayscale(0%);
-}
-
-@media (max-width: 800px) {
-  #about .box {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 34px;
-  }
-
-  #about .my-picture {
-    max-width: 270px;
-  }
-
-  #about .my-picture img {
-    height: 340px;
-  }
-
-  #about .about-content {
-    text-align: left;
-  }
-}
-
-@media (max-width: 560px) {
-  #about {
-    padding: 54px 18px;
-  }
-
-  #about .personal-info,
-  #about .about-extra {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
-  #about .about-detail-card {
-    padding: 18px;
-  }
-
-  #about #certificate {
-    margin-top: 54px;
-  }
-
-  #about #certificate .education a,
-  #about #certificate .education li {
-    flex-direction: column;
-    width: 100%;
-  }
-
-  #about #certificate .education img {
-    width: 100%;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  #about * {
-    scroll-behavior: auto;
-    transition-duration: .01ms !important;
-    animation-duration: .01ms !important;
-  }
-}
-
-
-/* About Me refinement: balanced cards, original dark + lightgreen identity */
-#about {
-  background: #141313;
-  color: #fff;
-  padding: clamp(54px, 7vw, 88px) clamp(18px, 5vw, 64px);
-}
-#about .box {
-  width: 100%;
-  max-width: 1180px;
-  margin: 0 auto;
-  display: grid;
-  grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
-  align-items: start;
-  gap: clamp(28px, 4vw, 58px);
-}
-#about .my-picture {
-  width: 100%;
-  max-width: 300px;
-  margin: 8px auto 0;
-}
-#about .my-picture img {
-  display: block;
-  width: 100%;
-  height: 390px;
-  margin: 0;
-  object-fit: cover;
-  object-position: center;
-  border: 1px solid rgba(144,238,144,.25);
-  border-radius: 16px;
-  filter: grayscale(100%);
-  box-shadow: 0 18px 42px rgba(0,0,0,.32);
-}
-#about .about-content {
-  min-width: 0;
-  margin: 0;
-  padding: 0;
-}
-#about .about-content .sub-title {
-  margin: 0 0 16px;
-  color: lightgreen;
-  font-family: 'Poppins', sans-serif;
-  font-size: clamp(34px, 4vw, 50px);
-  line-height: 1.15;
-}
-#about .about-content > p {
-  max-width: 760px;
-  margin: 0 0 24px;
-  color: #e5e5e5;
-  font-size: 15px;
-  line-height: 1.85;
-  text-align: left;
-}
-#about .info1 { display: block; width: 100%; }
-#about .personal-info {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 22px;
-  margin: 0;
-  padding: 0;
-  border-top: 1px solid #343a34;
-  list-style: none;
-}
-#about .personal-info li {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: center;
-  gap: 5px;
-  width: auto;
-  min-width: 0;
-  min-height: 66px;
-  margin: 0;
-  padding: 12px 2px;
-  border: 0;
-  border-bottom: 1px solid #343a34;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: #fff;
-  overflow-wrap: anywhere;
-}
-#about .personal-info li strong {
-  color: lightgreen;
-  font-size: 10px;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-}
-#about .personal-info li span {
-  color: #ededed;
-  font-size: 13px;
-  line-height: 1.5;
-}
+/* Restore the original About Me direction; refine only the card arrangement */
 #about .about-extra {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: stretch;
-  gap: 18px;
-  margin-top: 24px;
+  gap: clamp(14px, 1.8vw, 22px);
+  width: 100%;
+  margin-top: 22px;
 }
+
 #about .about-detail-card {
-  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
-  min-height: 210px;
-  padding: 22px;
-  overflow: hidden;
-  border: 1px solid rgba(144,238,144,.24);
-  border-radius: 14px;
-  background: linear-gradient(145deg, #242a24 0%, #191d19 100%);
-  box-shadow: 0 12px 28px rgba(0,0,0,.24);
-  transition: transform .28s ease, border-color .28s ease, box-shadow .28s ease;
-}
-#about .about-detail-card::after {
-  content: "";
-  position: absolute;
-  width: 130px;
-  height: 130px;
-  right: -54px;
-  bottom: -64px;
-  border: 1px solid rgba(144,238,144,.16);
-  border-radius: 50%;
-  box-shadow: 0 0 0 14px rgba(144,238,144,.035), 0 0 0 29px rgba(144,238,144,.025);
-  pointer-events: none;
-}
-#about .about-detail-card:hover {
-  transform: translateY(-6px);
-  border-color: rgba(144,238,144,.65);
-  box-shadow: 0 18px 36px rgba(0,0,0,.34), 0 0 20px rgba(144,238,144,.07);
-}
-#about .about-card-heading {
-  display: flex;
-  align-items: center;
-  gap: 13px;
-  margin: 0 0 18px;
-}
-#about .about-card-icon {
-  display: grid;
-  place-items: center;
-  flex: 0 0 44px;
-  width: 44px;
-  height: 44px;
-  border: 1px solid rgba(144,238,144,.35);
-  border-radius: 12px;
-  background: rgba(144,238,144,.1);
-  color: lightgreen;
-  font-size: 18px;
-}
-#about .about-kicker {
-  display: block;
-  margin: 0 0 4px;
-  color: #a9c7a9;
-  font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-}
-#about .about-card-heading h2 {
-  margin: 0;
-  color: lightgreen;
-  font-size: 21px;
-  line-height: 1.2;
-}
-#about .about-tags {
-  display: flex;
-  flex-wrap: wrap;
-  align-content: flex-start;
-  gap: 9px;
-  margin: 0 0 15px;
-}
-#about .about-tags span {
-  display: inline-flex;
-  align-items: center;
-  padding: 8px 11px;
-  border: 1px solid rgba(144,238,144,.25);
-  border-radius: 7px;
-  background: rgba(144,238,144,.075);
-  color: #d7efd7;
-  font-size: 11px;
-  line-height: 1.25;
-  transition: background .22s ease, border-color .22s ease, transform .22s ease;
-}
-#about .about-tags span:hover {
-  transform: translateY(-2px);
-  border-color: rgba(144,238,144,.6);
-  background: rgba(144,238,144,.14);
-}
-#about .about-detail-card p {
-  position: relative;
-  z-index: 1;
-  margin: auto 0 0;
-  color: #c0c9c0;
-  font-size: 12px;
-  line-height: 1.7;
-}
-#about #certificate {
-  width: 100%;
-  max-width: 1180px;
-  margin: 68px auto 0;
-  padding: 28px 0 0;
-  border-top: 1px solid #343a34;
-  background: transparent;
-}
-#about #certificate .sub-title1 {
-  margin: 0 0 22px;
-  color: lightgreen;
-  font-size: clamp(26px, 3vw, 34px);
-}
-#about #certificate .education {
-  display: flex;
-  justify-content: flex-start;
-  align-items: flex-start;
-  gap: 18px;
-  margin: 0;
-  padding: 0;
-}
-#about #certificate .education a,
-#about #certificate .education li {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin: 0;
-  padding: 0;
-}
-#about #certificate .education li { list-style: none; }
-#about #certificate .education img {
-  display: block;
-  width: min(100%, 420px);
-  height: auto;
-  margin: 0;
-  border: 1px solid rgba(144,238,144,.2);
-  border-radius: 10px;
-  filter: grayscale(25%);
-  transition: transform .3s ease, filter .3s ease, border-color .3s ease;
-}
-#about #certificate .education img:hover {
-  transform: translateY(-5px);
-  filter: grayscale(0%);
-  border-color: rgba(144,238,144,.6);
-  box-shadow: 0 12px 28px rgba(0,0,0,.3);
+  min-height: 220px;
+  height: 100%;
+  padding: clamp(18px, 2vw, 24px);
 }
 
-/* Subtle entrance animation for the About section */
+#about .about-card-heading {
+  min-height: 48px;
+  margin-bottom: 18px;
+}
+
+#about .about-tags {
+  align-content: flex-start;
+  min-height: 56px;
+}
+
+#about .about-detail-card p {
+  margin-top: auto;
+}
+
 #about .about-reveal {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1);
+  transform: translateY(18px);
+  transition: opacity .65s ease, transform .65s cubic-bezier(.2,.7,.2,1);
 }
+
 #about .about-reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
-#about .about-detail-card:nth-child(2) { transition-delay: .12s; }
-#about .about-reveal.is-visible.about-detail-card:nth-child(2) { transition-delay: .12s; }
 
-@media (max-width: 820px) {
-  #about .box {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 30px;
+@media (max-width: 760px) {
+  #about .about-extra {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  #about .my-picture { max-width: 270px; }
-  #about .my-picture img { height: 340px; }
+  #about .about-detail-card {
+    min-height: 210px;
+  }
 }
+
 @media (max-width: 600px) {
-  #about { padding: 52px 18px; }
-  #about .personal-info,
-  #about .about-extra { grid-template-columns: minmax(0, 1fr); }
-  #about .about-detail-card { min-height: 0; padding: 20px; }
-  #about #certificate { margin-top: 48px; }
-  #about #certificate .education a,
-  #about #certificate .education li { flex-direction: column; width: 100%; }
-  #about #certificate .education img { width: 100%; }
+  #about .about-extra {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  #about .about-detail-card {
+    min-height: 0;
+    height: auto;
+  }
+  #about .about-tags {
+    min-height: 0;
+  }
 }
+
 @media (prefers-reduced-motion: reduce) {
   #about .about-reveal,
-  #about .about-detail-card,
-  #about .about-tags span,
-  #about #certificate .education img {
+  #about .about-detail-card {
     transition: none !important;
     transform: none !important;
   }
-  #about .about-reveal { opacity: 1; }
+  #about .about-reveal {
+    opacity: 1;
+  }
 }

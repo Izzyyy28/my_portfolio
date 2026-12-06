@@ -2518,3 +2518,345 @@ nav ul li a::after {
 @media (prefers-reduced-motion: reduce) {
   #about .about-detail-card { transition: none; }
 }
+
+
+/* About Me redesign — clean, minimal and responsive */
+#about {
+  padding: clamp(64px, 8vw, 104px) clamp(20px, 6vw, 84px);
+  background: #111412;
+  color: #e7eee7;
+}
+
+#about .box {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(220px, 300px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(34px, 5vw, 68px);
+}
+
+#about .my-picture {
+  width: 100%;
+  max-width: 300px;
+  margin: 8px auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: none;
+  box-shadow: none;
+}
+
+#about .my-picture::before {
+  display: none;
+}
+
+#about .my-picture img {
+  display: block;
+  width: 100%;
+  height: 390px;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid #343d35;
+  border-radius: 8px;
+  filter: grayscale(100%);
+  box-shadow: 0 14px 34px rgba(0,0,0,.24);
+}
+
+#about .about-content {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+}
+
+#about .about-content::before {
+  content: "A LITTLE ABOUT ME";
+  display: block;
+  margin: 0 0 12px;
+  color: #a5d6a5;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+}
+
+#about .about-content .sub-title {
+  margin: 0 0 18px;
+  color: #b7e4b7;
+  font-size: clamp(32px, 4.2vw, 46px);
+  font-weight: 700;
+  letter-spacing: .3px;
+  line-height: 1.15;
+}
+
+#about .about-content > p {
+  max-width: 740px;
+  margin: 0 0 26px;
+  color: #d0d8d0;
+  font-size: 15px;
+  line-height: 1.85;
+  text-align: left;
+}
+
+#about .info1 {
+  display: block;
+  width: 100%;
+}
+
+#about .personal-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #303a31;
+  list-style: none;
+}
+
+#about .personal-info li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 5px;
+  width: auto;
+  min-width: 0;
+  min-height: 68px;
+  margin: 0;
+  padding: 12px 0;
+  border: 0;
+  border-bottom: 1px solid #303a31;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #e7eee7;
+  font-size: 14px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+  transition: none;
+}
+
+#about .personal-info li:hover {
+  transform: none;
+  border-color: #303a31;
+  background: transparent;
+}
+
+#about .personal-info li strong {
+  color: #a5d6a5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+}
+
+#about .personal-info li span {
+  color: #e0e7e0;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+#about .about-extra {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+#about .about-detail-card {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #303a31;
+  border-radius: 8px;
+  background: #171c18;
+  box-shadow: none;
+  transition: border-color .2s ease;
+}
+
+#about .about-detail-card::after {
+  display: none;
+}
+
+#about .about-detail-card:hover {
+  transform: none;
+  border-color: #668b68;
+  box-shadow: none;
+}
+
+#about .about-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 16px;
+}
+
+#about .about-card-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  border: 1px solid #3d5940;
+  border-radius: 7px;
+  background: #202a21;
+  color: #b7e4b7;
+  font-size: 16px;
+}
+
+#about .about-kicker {
+  display: block;
+  margin: 0 0 3px;
+  color: #9aaf9b;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+#about .about-card-heading h2 {
+  margin: 0;
+  color: #e7eee7;
+  font-size: 19px;
+  line-height: 1.25;
+}
+
+#about .about-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0 0 13px;
+}
+
+#about .about-tags span {
+  padding: 7px 10px;
+  border: 1px solid #354638;
+  border-radius: 4px;
+  background: #1d261f;
+  color: #c9ddca;
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+#about .about-detail-card p {
+  margin: 0;
+  color: #aeb9af;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+#about #certificate {
+  width: 100%;
+  max-width: 1160px;
+  margin: 72px auto 0;
+  padding: 30px 0 0;
+  border-top: 1px solid #303a31;
+  background: transparent;
+}
+
+#about #certificate .sub-title1 {
+  margin: 0 0 22px;
+  color: #b7e4b7;
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 700;
+}
+
+#about #certificate .education {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+#about #certificate .education a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  text-decoration: none;
+}
+
+#about #certificate .education li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  list-style: none;
+}
+
+#about #certificate .education img {
+  display: block;
+  width: min(100%, 420px);
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid #303a31;
+  border-radius: 7px;
+  background: #171c18;
+  box-shadow: none;
+  filter: grayscale(25%);
+  transition: filter .2s ease, border-color .2s ease;
+}
+
+#about #certificate .education img:hover {
+  transform: none;
+  border-color: #668b68;
+  box-shadow: none;
+  filter: grayscale(0%);
+}
+
+@media (max-width: 800px) {
+  #about .box {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
+
+  #about .my-picture {
+    max-width: 270px;
+  }
+
+  #about .my-picture img {
+    height: 340px;
+  }
+
+  #about .about-content {
+    text-align: left;
+  }
+}
+
+@media (max-width: 560px) {
+  #about {
+    padding: 54px 18px;
+  }
+
+  #about .personal-info,
+  #about .about-extra {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #about .about-detail-card {
+    padding: 18px;
+  }
+
+  #about #certificate {
+    margin-top: 54px;
+  }
+
+  #about #certificate .education a,
+  #about #certificate .education li {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  #about #certificate .education img {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #about * {
+    scroll-behavior: auto;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+}

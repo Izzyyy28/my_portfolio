@@ -3148,3 +3148,65 @@ nav ul li a::after {
   background: #EA4335 !important;
   border-color: #EA4335 !important;
 }
+
+
+/* Homepage load and reload entrance sequence */
+@keyframes homepageBackgroundReveal {
+  from { opacity: 0; }
+  to { opacity: .85; }
+}
+
+@keyframes homepageElementReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#header::before {
+  animation: homepageBackgroundReveal 1.25s ease-out both;
+}
+
+#header .header-text h1 {
+  opacity: 0;
+  animation: homepageElementReveal .8s .18s cubic-bezier(.2,.7,.2,1) both;
+}
+
+#header .header-text p {
+  opacity: 0;
+  animation: homepageElementReveal .8s .42s cubic-bezier(.2,.7,.2,1) both;
+}
+
+#header .home-cta {
+  opacity: 0;
+  animation: homepageElementReveal .8s .68s cubic-bezier(.2,.7,.2,1) both;
+}
+
+#header .icon-container {
+  animation: none !important;
+}
+
+#header .icon-container a {
+  opacity: 0;
+  animation: homepageElementReveal .65s cubic-bezier(.2,.7,.2,1) both;
+}
+
+#header .icon-container a:nth-child(1) { animation-delay: .82s; }
+#header .icon-container a:nth-child(2) { animation-delay: .98s; }
+#header .icon-container a:nth-child(3) { animation-delay: 1.14s; }
+
+@media (prefers-reduced-motion: reduce) {
+  #header::before,
+  #header .header-text h1,
+  #header .header-text p,
+  #header .home-cta,
+  #header .icon-container a {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

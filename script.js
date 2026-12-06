@@ -215,3 +215,35 @@ document.querySelectorAll('.portfolio-close').forEach(button => {
 
   revealItems.forEach((item) => observer.observe(item));
 })();
+
+
+/* Home hero typewriter: keep "Aspiring" static and animate only the profession */
+(() => {
+  const target = document.querySelector("#header .multiple-text");
+  if (!target || target.dataset.typewriterReady === "true") return;
+
+  target.dataset.typewriterReady = "true";
+  const phrase = "Web Developer";
+  let index = 0;
+  let deleting = false;
+
+  const type = () => {
+    target.textContent = phrase.slice(0, index);
+
+    if (!deleting && index < phrase.length) {
+      index++;
+      setTimeout(type, 105);
+    } else if (!deleting) {
+      deleting = true;
+      setTimeout(type, 1500);
+    } else if (index > 0) {
+      index--;
+      setTimeout(type, 55);
+    } else {
+      deleting = false;
+      setTimeout(type, 350);
+    }
+  };
+
+  type();
+})();

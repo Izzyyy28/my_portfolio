@@ -3125,3 +3125,26 @@ nav ul li a::after {
 #header .icon-container a:hover i {
   color: #fff !important;
 }
+
+
+/* Apply brand fills to homepage social links (Font Awesome classes are on the anchors) */
+#header .icon-container a.fa-facebook-f:hover,
+#header .icon-container a.fa-facebook-f:focus {
+  color: #fff !important;
+  background: #1877F2 !important;
+  border-color: #1877F2 !important;
+}
+
+#header .icon-container a.fa-instagram:hover,
+#header .icon-container a.fa-instagram:focus {
+  color: #fff !important;
+  background: #E1306C !important;
+  border-color: #E1306C !important;
+}
+
+#header .icon-container a.fa-envelope:hover,
+#header .icon-container a.fa-envelope:focus {
+  color: #fff !important;
+  background: #EA4335 !important;
+  border-color: #EA4335 !important;
+}

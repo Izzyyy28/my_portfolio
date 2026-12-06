@@ -2873,3 +2873,80 @@ nav ul li a::after {
     transition: none !important;
   }
 }
+
+
+/* Home intro action-style elements — intentionally non-clickable until destinations are ready */
+#header .home-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  animation: homeTextEnter 1.05s .12s cubic-bezier(.2,.7,.2,1) both;
+}
+
+#header .home-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 0 14px;
+  border: 1px solid rgba(255,255,255,.88);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  user-select: none;
+  cursor: default;
+  transition: transform .25s ease, box-shadow .25s ease, background .25s ease;
+}
+
+#header .home-cta-primary {
+  color: #171717;
+  background: #fff;
+}
+
+#header .home-cta-secondary {
+  color: #fff;
+  background: rgba(10,10,10,.32);
+}
+
+#header .home-cta-button i {
+  font-size: 13px;
+}
+
+#header .home-cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(0,0,0,.2);
+}
+
+#header .home-cta-primary:hover {
+  background: #f1f1f1;
+}
+
+#header .home-cta-secondary:hover {
+  background: rgba(255,255,255,.12);
+}
+
+@media (max-width: 760px) {
+  #header .home-cta {
+    margin-top: 16px;
+    gap: 9px;
+  }
+
+  #header .home-cta-button {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #header .home-cta,
+  #header .home-cta-button {
+    animation: none !important;
+    transition: none !important;
+  }
+}

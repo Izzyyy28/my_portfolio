@@ -2950,3 +2950,41 @@ nav ul li a::after {
     transition: none !important;
   }
 }
+
+
+/* Keep the static "Aspiring" heading fixed while its profession types */
+#header .header-text h1 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: .22em;
+  row-gap: .08em;
+}
+
+#header .header-text .multiple-text {
+  display: inline-block;
+  min-width: 13.2ch;
+  white-space: nowrap;
+  color: lightgreen;
+}
+
+#header .header-text .multiple-text::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: .82em;
+  margin-left: 4px;
+  vertical-align: -.04em;
+  background: lightgreen;
+  animation: professionCursorBlink .8s steps(2, start) infinite;
+}
+
+@keyframes professionCursorBlink {
+  to { visibility: hidden; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #header .header-text .multiple-text::after {
+    animation: none;
+  }
+}

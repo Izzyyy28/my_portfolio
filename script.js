@@ -185,3 +185,33 @@ document.querySelectorAll('.portfolio-close').forEach(button => {
     });
   });
 });
+
+
+/* About section reveal animation (respects reduced-motion preferences). */
+(() => {
+  const about = document.getElementById('about');
+  if (!about) return;
+
+  const revealItems = about.querySelectorAll(
+    '.my-picture, .about-content > *, .about-detail-card, #certificate > div'
+  );
+
+  revealItems.forEach((item) => item.classList.add('about-reveal'));
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches ||
+      !('IntersectionObserver' in window)) {
+    revealItems.forEach((item) => item.classList.add('is-visible'));
+    return;
+  }
+
+  const observer = new IntersectionObserver((entries, currentObserver) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        currentObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+
+  revealItems.forEach((item) => observer.observe(item));
+})();

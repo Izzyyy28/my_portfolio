@@ -2990,7 +2990,7 @@ nav ul li a::after {
 }
 
 
-/* Homepage social icons — raised placement with subtle shrink-on-hover */
+/* Homepage social icons — brand colors only on hover */
 #header .icon-container {
   bottom: 16%;
   gap: 15px;
@@ -3004,7 +3004,6 @@ nav ul li a::after {
   color: #fff;
   box-shadow: 0 4px 14px rgba(0,0,0,.18);
   transition:
-    transform .28s cubic-bezier(.2,.7,.2,1),
     color .28s ease,
     background .28s ease,
     border-color .28s ease,
@@ -3016,7 +3015,6 @@ nav ul li a::after {
   border-color: #1877F2;
   background: #1877F2;
   box-shadow: 0 8px 24px rgba(24,119,242,.38);
-  transform: translateY(-5px) scale(0.92);
 }
 
 #header .icon-container a.fa-instagram:hover {
@@ -3024,7 +3022,6 @@ nav ul li a::after {
   border-color: #E1306C;
   background: linear-gradient(135deg, #833AB4 0%, #C13584 48%, #E1306C 100%);
   box-shadow: 0 8px 24px rgba(225,48,108,.36);
-  transform: translateY(-5px) scale(0.92);
 }
 
 #header .icon-container a.fa-envelope:hover {
@@ -3032,7 +3029,6 @@ nav ul li a::after {
   border-color: #EA4335;
   background: #EA4335;
   box-shadow: 0 8px 24px rgba(234,67,53,.36);
-  transform: translateY(-5px) scale(0.92);
 }
 
 @media (max-width: 760px) {

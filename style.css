@@ -3013,12 +3013,20 @@ nav ul li a::after {
 }
 
 
+#header .icon-container a,
 #header .icon-container a:hover,
 #header .icon-container a:focus,
 #header .icon-container a:active {
-  color: inherit !important;
+  box-sizing: border-box !important;
+  width: 39px !important;
+  height: 39px !important;
+  padding: 0 !important;
+  font-size: 17px !important;
+  line-height: 1 !important;
+  color: #fff !important;
   background: rgba(0,0,0,.34) !important;
-  border-color: rgba(255,255,255,.68) !important;
+  border: 1px solid rgba(255,255,255,.68) !important;
+  border-radius: 9px !important;
   box-shadow: 0 4px 14px rgba(0,0,0,.18) !important;
   transform: none !important;
   transition: none !important;

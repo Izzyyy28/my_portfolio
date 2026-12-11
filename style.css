@@ -2614,7 +2614,7 @@ nav ul li a::after {
   background: transparent;
 }
 
-#header #navigation {
+#navigation {
   position: absolute;
   top: 14px;
   left: 6%;
@@ -2633,7 +2633,7 @@ nav ul li a::after {
   -webkit-backdrop-filter: blur(12px);
 }
 
-#header #navigation .logo {
+#navigation .logo {
   position: static;
   width: auto;
   margin: 0;
@@ -2643,7 +2643,7 @@ nav ul li a::after {
   letter-spacing: -.8px;
 }
 
-#header #navigation ul {
+#navigation ul {
   display: flex;
   align-items: center;
   gap: clamp(20px, 3.2vw, 48px);
@@ -2652,13 +2652,13 @@ nav ul li a::after {
   padding: 0;
 }
 
-#header #navigation ul li {
+#navigation ul li {
   display: block;
   margin: 0;
   list-style: none;
 }
 
-#header #navigation ul li a {
+#navigation ul li a {
   color: #f4f4f4;
   font-size: 13px;
   font-weight: 500;
@@ -2666,11 +2666,11 @@ nav ul li a::after {
   transition: color .25s ease;
 }
 
-#header #navigation ul li a:hover {
+#navigation ul li a:hover {
   color: lightgreen;
 }
 
-#header #navigation ul li a::after {
+#navigation ul li a::after {
   background: lightgreen;
   bottom: -7px;
   transition: width .3s ease;
@@ -2766,7 +2766,7 @@ nav ul li a::after {
     background: linear-gradient(90deg, rgba(0,0,0,.62), rgba(0,0,0,.24));
   }
 
-  #header #navigation {
+  #navigation {
     top: 12px;
     left: 4%;
     width: 92%;
@@ -2774,11 +2774,11 @@ nav ul li a::after {
     padding: 0 17px;
   }
 
-  #header #navigation ul {
+  #navigation ul {
     gap: clamp(11px, 3vw, 22px);
   }
 
-  #header #navigation ul li a {
+  #navigation ul li a {
     font-size: 11px;
   }
 
@@ -2804,19 +2804,19 @@ nav ul li a::after {
 }
 
 @media (max-width: 420px) {
-  #header #navigation {
+  #navigation {
     padding: 0 12px;
   }
 
-  #header #navigation .logo {
+  #navigation .logo {
     font-size: 18px;
   }
 
-  #header #navigation ul {
+  #navigation ul {
     gap: 10px;
   }
 
-  #header #navigation ul li a {
+  #navigation ul li a {
     font-size: 10px;
   }
 
@@ -2836,7 +2836,7 @@ nav ul li a::after {
     animation: none !important;
   }
 
-  #header #navigation ul li a,
+  #navigation ul li a,
   #header .icon-container a {
     transition: none !important;
   }
@@ -3001,8 +3001,8 @@ nav ul li a::after {
 }
 
 
-/* Keep the main navbar visible across every section */
-#header #navigation {
+/* Keep the main navbar fixed above every page section */
+#navigation {
   position: fixed !important;
   top: 14px;
   left: 6%;
@@ -3018,7 +3018,7 @@ nav ul li a::after {
 }
 
 @media (max-width: 760px) {
-  #header #navigation {
+  #navigation {
     top: 12px;
     left: 4%;
     z-index: 9999;
@@ -3066,7 +3066,7 @@ nav ul li a::after {
 
 
 /* Navbar logo color */
-#header #navigation .logo {
+#navigation .logo {
   color: #FFFFFF !important;
 }
 
@@ -4213,7 +4213,7 @@ nav ul li a::after {
 
 
 /* Restore the original pill-shaped navbar radius */
-#header #navigation {
+#navigation {
   border-radius: 999px !important;
 }
 

@@ -3515,3 +3515,30 @@ nav ul li a::after {
     text-align: left;
   }
 }
+
+
+/* Give the About section a full-screen first-view height */
+#about {
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+}
+
+#about > .box {
+  width: 100%;
+}
+
+@media (max-width: 760px) {
+  #about {
+    min-height: 100vh;
+    height: auto;
+    align-items: center;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  #about > .box {
+    width: 100%;
+  }
+}

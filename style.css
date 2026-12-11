@@ -2342,33 +2342,6 @@ nav ul li a::after {
   text-transform: uppercase;
 }
 
-#about #certificate {
-  max-width: 1180px;
-  margin: clamp(58px, 8vw, 90px) auto 0;
-  padding-top: 28px;
-  border-top: 1px solid rgba(144, 238, 144, 0.18);
-}
-
-#about #certificate .sub-title1 {
-  margin: 0 0 22px;
-  color: lightgreen;
-  font-size: clamp(25px, 3vw, 34px);
-}
-
-#about #certificate .education img {
-  max-width: min(100%, 420px);
-  height: auto;
-  margin: 8px;
-  border: 1px solid rgba(144, 238, 144, 0.18);
-  border-radius: 12px;
-  transition: transform .25s ease, box-shadow .25s ease;
-}
-
-#about #certificate .education img:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 12px 28px rgba(0,0,0,.35);
-}
-
 @media (max-width: 760px) {
   #about .box {
     grid-template-columns: minmax(0, 1fr);
@@ -2395,15 +2368,10 @@ nav ul li a::after {
     grid-template-columns: minmax(0, 1fr);
     text-align: left;
   }
-
-  #about #certificate {
-    text-align: center;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  #about .personal-info li,
-  #about #certificate .education img {
+  #about .personal-info li {
     transition: none;
   }
 }
@@ -3372,9 +3340,5 @@ nav ul li a::after {
 
   #about .personal-info {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  #about #certificate {
-    margin-top: 48px;
   }
 }

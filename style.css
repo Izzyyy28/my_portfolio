@@ -3778,3 +3778,57 @@ nav ul li a::after {
     height: min(390px, 105vw) !important;
   }
 }
+
+
+/* Latest About request: larger portrait with the full text column on its right */
+@media (min-width: 761px) {
+  #about > .box {
+    display: grid !important;
+    grid-template-columns: minmax(360px, 440px) minmax(0, 1fr) !important;
+    align-items: start !important;
+    column-gap: clamp(24px, 3vw, 40px) !important;
+    width: 100% !important;
+  }
+
+  #about .my-picture {
+    width: 100% !important;
+    max-width: 440px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  #about .my-picture img {
+    display: block !important;
+    width: 100% !important;
+    height: 515px !important;
+    margin: 0 !important;
+    object-fit: cover !important;
+    object-position: center !important;
+  }
+
+  #about .about-content {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    align-self: start !important;
+    text-align: left !important;
+  }
+}
+
+@media (max-width: 760px) {
+  #about > .box {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  #about .my-picture {
+    width: min(100%, 310px) !important;
+    max-width: 310px !important;
+    margin: 0 auto !important;
+  }
+
+  #about .my-picture img {
+    height: min(390px, 105vw) !important;
+  }
+}

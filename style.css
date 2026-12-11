@@ -3931,3 +3931,11 @@ nav ul li a::after {
 #about .about-content .personal-info > li > .education-school {
   margin-top: 2px !important;
 }
+
+
+/* Move the About text column slightly closer to the portrait */
+@media (min-width: 761px) {
+  #about > .box {
+    column-gap: 12px !important;
+  }
+}

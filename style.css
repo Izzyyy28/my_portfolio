@@ -4210,3 +4210,9 @@ nav ul li a::after {
   border-radius: 2px;
   background: rgba(143, 240, 160, .65);
 }
+
+
+/* Restore the original pill-shaped navbar radius */
+#header #navigation {
+  border-radius: 999px !important;
+}

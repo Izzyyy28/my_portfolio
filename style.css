@@ -4185,3 +4185,10 @@ nav ul li a::after {
 #about .about-skill-tags {
   margin-bottom: 16px;
 }
+
+
+/* Align the Experience supporting note with the Project-Based Learning text */
+#about #experience-panel > .skills-note {
+  margin-left: 19px !important;
+  text-align: left !important;
+}

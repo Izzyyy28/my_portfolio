@@ -4210,3 +4210,83 @@ nav ul li a::after {
   border-radius: 2px;
   background: rgba(143, 240, 160, .65);
 }
+
+
+/* Global fixed navbar: keep navigation visible on About and all other sections */
+#navigation {
+  position: fixed !important;
+  top: 14px !important;
+  left: 6% !important;
+  z-index: 99999 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 88% !important;
+  height: 54px !important;
+  padding: 0 25px !important;
+  box-sizing: border-box !important;
+  border: 1px solid rgba(255,255,255,.12) !important;
+  border-radius: 12px !important;
+  background: rgba(18,18,18,.88) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+#navigation .logo {
+  position: static !important;
+  width: auto !important;
+  margin: 0 !important;
+  color: #fff !important;
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  letter-spacing: -.8px !important;
+}
+
+#navigation ul {
+  display: flex !important;
+  align-items: center !important;
+  gap: clamp(20px, 3.2vw, 48px) !important;
+  float: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#navigation ul li {
+  display: block !important;
+  margin: 0 !important;
+  list-style: none !important;
+}
+
+#navigation ul li a {
+  color: #f4f4f4 !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  text-decoration: none !important;
+  white-space: nowrap;
+}
+
+#navigation ul li a:hover,
+#navigation ul li a:focus-visible {
+  color: lightgreen !important;
+}
+
+#header, #about, #Services, #contact {
+  scroll-margin-top: 88px !important;
+}
+
+@media (max-width: 760px) {
+  #navigation {
+    top: 12px !important;
+    left: 4% !important;
+    width: 92% !important;
+    height: 50px !important;
+    padding: 0 12px !important;
+  }
+
+  #navigation .logo { font-size: 18px !important; }
+  #navigation ul { gap: 10px !important; }
+  #navigation ul li a { font-size: 10px !important; }
+  #header, #about, #Services, #contact {
+    scroll-margin-top: 76px !important;
+  }
+}

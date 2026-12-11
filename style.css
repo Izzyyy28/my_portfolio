@@ -3939,3 +3939,11 @@ nav ul li a::after {
     column-gap: 12px !important;
   }
 }
+
+
+/* Restore a comfortable gap between the About portrait and text */
+@media (min-width: 761px) {
+  #about > .box {
+    column-gap: 28px !important;
+  }
+}

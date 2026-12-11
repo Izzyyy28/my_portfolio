@@ -3342,3 +3342,176 @@ nav ul li a::after {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+/* Final About reference alignment and proportions */
+#about {
+  padding: 56px clamp(22px, 3.6vw, 48px) 52px;
+  background: #211f1f;
+}
+
+#about .box {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(300px, 340px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(28px, 3.6vw, 42px);
+}
+
+#about .my-picture {
+  width: 100%;
+  max-width: 340px;
+  margin: 0;
+  padding: 11px;
+  border: 1px solid rgba(144, 238, 144, .3);
+  border-radius: 23px;
+  background: rgba(91, 220, 91, .13);
+  box-shadow: 0 0 24px rgba(104, 255, 104, .08);
+}
+
+#about .my-picture::before {
+  inset: 18px -13px -13px 18px;
+  border: 1px solid rgba(144, 238, 144, .2);
+  border-radius: 23px;
+}
+
+#about .my-picture img {
+  display: block;
+  width: 100%;
+  height: 380px;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 13px;
+  filter: none;
+}
+
+#about .about-content {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+#about .about-content::before {
+  content: "GET TO KNOW ME";
+  display: block;
+  margin: 0 0 5px;
+  color: #f2f2f2;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  line-height: 1.35;
+}
+
+#about .about-content .sub-title {
+  margin: 0 0 7px;
+  color: #62f27c;
+  font-size: clamp(42px, 5.8vw, 56px);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -1px;
+}
+
+#about .about-content p {
+  max-width: 720px;
+  margin: 0;
+  color: #f0eeee;
+  font-size: 15px;
+  line-height: 1.3;
+  text-align: justify;
+}
+
+#about .info1 {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(255,255,255,.17);
+}
+
+#about .personal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#about .personal-info li {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  width: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 9px 3px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.4;
+  transition: none;
+}
+
+#about .personal-info li:hover {
+  transform: none;
+  border-color: transparent;
+  background: transparent;
+}
+
+#about .personal-info li strong {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+#about .personal-info li .education-school {
+  margin-top: -5px;
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  #about {
+    padding: 48px 22px 42px;
+  }
+
+  #about .box {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+  }
+
+  #about .my-picture {
+    width: min(100%, 310px);
+    max-width: 310px;
+    margin: 0 auto;
+  }
+
+  #about .my-picture img {
+    height: min(390px, 105vw);
+  }
+
+  #about .about-content {
+    width: 100%;
+    text-align: left;
+  }
+
+  #about .about-content::before {
+    font-size: 13px;
+  }
+
+  #about .about-content .sub-title {
+    font-size: clamp(38px, 10vw, 50px);
+  }
+
+  #about .about-content p {
+    text-align: left;
+  }
+}

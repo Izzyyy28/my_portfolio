@@ -247,3 +247,42 @@ document.querySelectorAll('.portfolio-close').forEach(button => {
 
   type();
 })();
+
+
+/* Accessible interactive tabs for About: Skills, Experience, and Education */
+(() => {
+  const tabList = document.querySelector('#about .about-tab-list');
+  if (!tabList || tabList.dataset.ready === 'true') return;
+  const tabs = Array.from(tabList.querySelectorAll('[data-about-tab]'));
+  const panels = tabs.map(tab => document.getElementById(tab.dataset.aboutTab)).filter(Boolean);
+  if (!tabs.length || !panels.length) return;
+  tabList.dataset.ready = 'true';
+
+  const activateTab = (selectedTab, moveFocus = false) => {
+    tabs.forEach(tab => {
+      const selected = tab === selectedTab;
+      tab.classList.toggle('active', selected);
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      const panel = document.getElementById(tab.dataset.aboutTab);
+      if (panel) panel.hidden = !selected;
+    });
+    if (moveFocus) selectedTab.focus();
+  };
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => activateTab(tab));
+    tab.addEventListener('keydown', event => {
+      let nextIndex = index;
+      if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+      else if (event.key === 'Home') nextIndex = 0;
+      else if (event.key === 'End') nextIndex = tabs.length - 1;
+      else return;
+      event.preventDefault();
+      activateTab(tabs[nextIndex], true);
+    });
+  });
+
+  activateTab(tabs[0]);
+})();

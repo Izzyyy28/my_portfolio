@@ -3720,3 +3720,61 @@ nav ul li a::after {
     height: min(390px, 105vw);
   }
 }
+
+
+/* Correct the About layout: override the site's global flex and image offsets */
+#about > .box {
+  display: grid !important;
+  grid-template-columns: 410px minmax(0, 1fr) !important;
+  flex-direction: initial !important;
+  flex-wrap: nowrap !important;
+  justify-content: initial !important;
+  align-items: start !important;
+  column-gap: 22px !important;
+}
+
+#about .my-picture {
+  width: 390px !important;
+  max-width: 390px !important;
+  margin: 0 !important;
+  padding: 11px !important;
+  box-sizing: border-box !important;
+}
+
+#about .my-picture img {
+  display: block !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: 455px !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  filter: none !important;
+}
+
+#about .about-content {
+  min-width: 0 !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  align-self: start !important;
+}
+
+@media (max-width: 760px) {
+  #about > .box {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    flex-wrap: initial !important;
+    row-gap: 30px !important;
+  }
+
+  #about .my-picture {
+    width: min(100%, 310px) !important;
+    max-width: 310px !important;
+    margin: 0 auto !important;
+  }
+
+  #about .my-picture img {
+    height: min(390px, 105vw) !important;
+  }
+}

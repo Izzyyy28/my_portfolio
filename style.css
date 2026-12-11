@@ -3963,3 +3963,11 @@ nav ul li a::after {
     margin-left: 18px !important;
   }
 }
+
+
+/* Fine-tune: move About text slightly farther from the portrait */
+@media (min-width: 761px) {
+  #about .about-content {
+    margin-left: 32px !important;
+  }
+}

@@ -4204,7 +4204,7 @@ nav ul li a::after {
   content: "";
   position: absolute;
   left: 0;
-  top: 4px;
+  top: 14px !important;
   bottom: 4px;
   width: 2px;
   border-radius: 2px;

@@ -4179,3 +4179,9 @@ nav ul li a::after {
   #about .about-skill-tags { gap: 8px; }
   #about .about-skill-tags span { font-size: .84rem; padding: 8px 11px; }
 }
+
+
+/* Add breathing room below the My Skills tiles */
+#about .about-skill-tags {
+  margin-bottom: 16px;
+}

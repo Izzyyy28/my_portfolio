@@ -3210,3 +3210,171 @@ nav ul li a::after {
     transform: none !important;
   }
 }
+
+
+/* About section — close match to the supplied reference */
+#about {
+  padding: 56px clamp(24px, 5vw, 64px) 48px;
+  background: #211f1f;
+  color: #fff;
+}
+
+#about .box {
+  max-width: 1180px;
+  grid-template-columns: minmax(280px, .82fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: clamp(30px, 4vw, 48px);
+}
+
+#about .my-picture {
+  width: 100%;
+  max-width: 350px;
+  padding: 12px;
+  border: 1px solid rgba(144, 238, 144, .28);
+  border-radius: 23px;
+  background: linear-gradient(145deg, rgba(144,238,144,.25), rgba(144,238,144,.08));
+  box-shadow: 0 16px 38px rgba(0,0,0,.22);
+}
+
+#about .my-picture::before {
+  inset: 18px -13px -13px 18px;
+  border-color: rgba(144,238,144,.18);
+  border-radius: 23px;
+}
+
+#about .my-picture img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 13px;
+  filter: none;
+}
+
+#about .about-content {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+#about .about-content::before {
+  margin: 0 0 5px;
+  color: #f2f2f2;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+#about .about-content .sub-title {
+  margin: 0 0 7px;
+  color: #62f27c;
+  font-size: clamp(38px, 5vw, 54px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -1px;
+}
+
+#about .about-content p {
+  max-width: 720px;
+  margin: 0;
+  color: #f0eeee;
+  font-size: 15px;
+  line-height: 1.35;
+  text-align: justify;
+}
+
+#about .info1 {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding-top: 9px;
+  border-top: 1px solid rgba(255,255,255,.17);
+}
+
+#about .personal-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#about .personal-info li {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-height: 0;
+  width: 100%;
+  margin: 0;
+  padding: 9px 3px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.4;
+  transition: none;
+}
+
+#about .personal-info li:hover {
+  transform: none;
+  border-color: transparent;
+  background: transparent;
+}
+
+#about .personal-info li strong {
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+#about .personal-info li .education-school {
+  margin-top: -5px;
+  font-size: 10px;
+}
+
+@media (max-width: 760px) {
+  #about {
+    padding: 52px 22px 42px;
+  }
+
+  #about .box {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+
+  #about .my-picture {
+    max-width: 310px;
+  }
+
+  #about .my-picture img {
+    height: min(390px, 105vw);
+  }
+
+  #about .about-content {
+    text-align: left;
+  }
+
+  #about .about-content::before {
+    font-size: 13px;
+  }
+
+  #about .about-content .sub-title {
+    font-size: clamp(36px, 10vw, 48px);
+  }
+
+  #about .about-content p {
+    text-align: left;
+  }
+
+  #about .personal-info {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #about #certificate {
+    margin-top: 48px;
+  }
+}

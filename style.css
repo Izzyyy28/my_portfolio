@@ -4232,3 +4232,15 @@ nav ul li a::after {
     padding-right: 8px !important;
   }
 }
+
+
+/* Slightly lower the fixed navbar for comfortable spacing */
+#navigation {
+  top: 24px !important;
+}
+
+@media (max-width: 760px) {
+  #navigation {
+    top: 18px !important;
+  }
+}

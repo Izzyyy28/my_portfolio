@@ -3647,3 +3647,33 @@ nav ul li a::after {
   width: 100%;
   height: 379px;
 }
+
+
+/* Enlarge About portrait by approximately 10% */
+#about > .box {
+  grid-template-columns: 375px minmax(0, 1fr);
+}
+
+#about .my-picture {
+  width: 358px;
+  max-width: 358px;
+}
+
+#about .my-picture img {
+  height: 417px;
+}
+
+@media (max-width: 760px) {
+  #about > .box {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #about .my-picture {
+    width: min(100%, 310px);
+    max-width: 310px;
+  }
+
+  #about .my-picture img {
+    height: min(390px, 105vw);
+  }
+}

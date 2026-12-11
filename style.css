@@ -3832,3 +3832,10 @@ nav ul li a::after {
     height: min(390px, 105vw) !important;
   }
 }
+
+
+/* Slightly raise the About image and text together */
+#about > .box {
+  position: relative !important;
+  top: -12px !important;
+}

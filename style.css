@@ -3955,3 +3955,11 @@ nav ul li a::after {
     column-gap: 42px !important;
   }
 }
+
+
+/* Add clear spacing between the About image and text */
+@media (min-width: 761px) {
+  #about .about-content {
+    margin-left: 18px !important;
+  }
+}

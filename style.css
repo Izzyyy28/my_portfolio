@@ -3839,3 +3839,9 @@ nav ul li a::after {
   position: relative !important;
   top: -12px !important;
 }
+
+
+/* Raise the About image and text a little further */
+#about > .box {
+  top: -24px !important;
+}

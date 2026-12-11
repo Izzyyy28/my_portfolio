@@ -3845,3 +3845,36 @@ nav ul li a::after {
 #about > .box {
   top: -24px !important;
 }
+
+
+/* Align About personal details with the left edge of the GET TO KNOW ME text */
+#about .info1,
+#about .personal-info {
+  width: 100% !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  text-align: left !important;
+}
+
+#about .personal-info li {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  text-align: left !important;
+  padding-left: 0 !important;
+  margin-left: 0 !important;
+  gap: 3px !important;
+}
+
+#about .personal-info li strong,
+#about .personal-info li span {
+  display: block !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  padding-left: 0 !important;
+  text-align: left !important;
+}
+
+#about .personal-info li .education-school {
+  margin-top: -2px !important;
+}

@@ -3947,3 +3947,11 @@ nav ul li a::after {
     column-gap: 28px !important;
   }
 }
+
+
+/* Shift the About text column a little farther right */
+@media (min-width: 761px) {
+  #about > .box {
+    column-gap: 42px !important;
+  }
+}
